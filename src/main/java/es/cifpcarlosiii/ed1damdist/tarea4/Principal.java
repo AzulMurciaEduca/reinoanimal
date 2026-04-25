@@ -1,4 +1,4 @@
-package paqAnimales;
+package es.cifpcarlosiii.ed1damdist.tarea4;
 
 public class Principal {
 
@@ -16,27 +16,32 @@ Esquema de clases de reino-animal
 */
 
 
-        Animal ani = new Animal();
+        Animal animal = new Animal("Velociprey");
 
-        Mamifero mami = new Mamifero();
+        Mamifero mamifero = new Mamifero("Lea");
 
-        Perro toby = new Perro();
+        Perro toby = new Perro("Toby");
 
-        Gato isidoro = new Gato();
+        Gato isidoro = new Gato("Isidoro");
         isidoro.pelos = 4;
 
-        ani = isidoro;
+        /**
+         * Instancias de las clases animal, mamifero, perro y gato
+         */
 
+        animal = isidoro;
         Gato g;
-        g = (Gato) ani;
+        g = (Gato) animal;
         System.out.println("pelos de gato: " + g.pelos);
 
         Animal array[] = new Animal[4];
 
-        array[0] = ani;
-        array[1] = mami;
+        array[0] = animal;
+        array[1] = mamifero;
         array[2] = toby;
         array[3] = isidoro;
+
+
 
         for (int i = 0; i < array.length; i++) {
             if (array[i] instanceof Perro) {
