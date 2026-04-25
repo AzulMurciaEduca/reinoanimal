@@ -1,3 +1,8 @@
+/**
+ * @author mariaelbal
+ * modifcaciones azuldelgado
+ * metodo main, creación de instancias de clases
+ */
 package es.cifpcarlosiii.ed1damdist.tarea4;
 
 public class Principal {

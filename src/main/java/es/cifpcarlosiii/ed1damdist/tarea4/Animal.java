@@ -1,3 +1,8 @@
+/**
+ * @author mariaelbal
+ * modifcaciones azuldelgado
+ * Clase animal definición para subclases, atributo nombre y métodos
+ */
 package es.cifpcarlosiii.ed1damdist.tarea4;
 
 public class Animal {

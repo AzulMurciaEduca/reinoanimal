@@ -1,3 +1,8 @@
+/**
+ * @author mariaelbal
+ * modifcaciones azuldelgado
+ * clase mamifero, métodos que define la clase
+ */
 package es.cifpcarlosiii.ed1damdist.tarea4;
 
 public class Mamifero extends Animal {

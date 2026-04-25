@@ -1,3 +1,8 @@
+/**
+ * @author mariaelbal
+ * modifcaciones azuldelgado
+ * subclase gato, métodos que definen la clase, dormir, maullar. atributo pelos
+ */
 package es.cifpcarlosiii.ed1damdist.tarea4;
 
 public class Gato extends Mamifero {
