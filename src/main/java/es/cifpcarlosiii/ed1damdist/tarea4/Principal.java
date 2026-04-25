@@ -20,13 +20,16 @@ Esquema de clases de reino-animal
 
         Mamifero mamifero = new Mamifero("Lea");
 
-        Perro toby = new Perro("Apolo");
+        Perro toby = new Perro("Toby");
 
-        Gato isidoro = new Gato("Bunny");
+        Gato isidoro = new Gato("Isidoro");
         isidoro.pelos = 4;
 
-        animal = isidoro;
+        /**
+         * Instancias de las clases animal, mamifero, perro y gato
+         */
 
+        animal = isidoro;
         Gato g;
         g = (Gato) animal;
         System.out.println("pelos de gato: " + g.pelos);

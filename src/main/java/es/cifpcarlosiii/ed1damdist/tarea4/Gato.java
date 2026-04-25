@@ -2,6 +2,8 @@ package es.cifpcarlosiii.ed1damdist.tarea4;
 
 public class Gato extends Mamifero {
 
+    public int pelos;
+
     public Gato(String nombre) {
         super(nombre);
     }
@@ -13,8 +15,10 @@ public class Gato extends Mamifero {
     public void setPelos(int pelos) {
         this.pelos = pelos;
     }
-
-    public int pelos;
+    /**
+     * Encapsulacion del atributo pelos
+     *
+     */
 
     @Override
     void dormir() {

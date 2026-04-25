@@ -16,6 +16,10 @@ public class Animal {
         this.nombre = nombre;
     }
 
+    /**
+     * Encapsulacion del atributo nombre
+     *
+     */
     void comer() {
         System.out.println("Necesita comer diarimente para sobrevivir");
     }

@@ -18,6 +18,11 @@ public class Perro extends Mamifero {
         System.out.println("Es un sonido ronco y sostenido");
     }
 
+    /**
+     * métodos de la clase Perro
+     * @param p
+     */
+
     @Override
     void relacionar(Animal p) {
         System.out.println("Con el perro: " + p.ToString());
