@@ -1,6 +1,18 @@
-package paqAnimales;
+package es.cifpcarlosiii.ed1damdist.tarea4;
 
 public class Gato extends Mamifero {
+
+    public Gato(String nombre) {
+        super(nombre);
+    }
+
+    public int getPelos() {
+        return pelos;
+    }
+
+    public void setPelos(int pelos) {
+        this.pelos = pelos;
+    }
 
     public int pelos;
 
@@ -15,7 +27,7 @@ public class Gato extends Mamifero {
 
     @Override
     void relacionar(Animal p) {
-        System.out.println("Con el gato: " + p.nombre);
+        System.out.println("Con el gato: " + p.ToString());
     }
 
 }
